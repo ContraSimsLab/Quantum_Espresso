@@ -1,0 +1,6 @@
+&dos
+  outdir = './out/'
+  prefix = 'aiida'
+  fildos = 'dos.dat'
+  DeltaE = 0.1
+/

@@ -1,0 +1,41 @@
+&CONTROL
+  calculation = 'nscf'
+  etot_conv_thr =   2.0000000000d-05
+  forc_conv_thr =   1.0000000000d-04
+  outdir = './out/'
+  prefix = 'aiida'
+  pseudo_dir = './../pseudo/'
+  tprnfor = .true.
+  tstress = .true.
+  verbosity = 'high'
+/
+&SYSTEM
+  degauss =   2.0000000000d-02
+  ecutrho =   800
+  ecutwfc =   100
+  ibrav = 0
+  nat = 2
+  nosym = .false.
+  ntyp = 1
+  nbnd = 16
+  occupations = 'tetrahedra'
+  smearing = 'gaussian'
+/
+&ELECTRONS
+  conv_thr =   4.0000000000d-10
+  electron_maxstep = 80
+  mixing_beta =   4.0000000000d-01
+/
+
+ATOMIC_SPECIES
+C      12.0107 C.pbesol-n-kjpaw_psl.1.0.0.UPF
+
+ATOMIC_POSITIONS crystal
+C            0.0000000000       0.0000000000       0.5000000000
+C            0.3333333434       0.6666666868       0.5000000000
+K_POINTS automatic
+30 30 1 0 0 0
+CELL_PARAMETERS angstrom
+      2.4672913551       0.0000000000       0.0000000000
+     -1.2336456776       2.1367369921       0.0000000000
+      0.0000000000       0.0000000000      20.0000000000
